@@ -1,3 +1,21 @@
+## 20261203 Mind+ V2.0.8
+
+- Added gesture classification and autonomous driving tasks to the Model Training tool
+- Added support for deploying image classification and object segmentation models to HuskyLens 2 and switched to local model conversion
+- Added a training framework for image classification and object detection, enabling model deployment to UNIHIKER K10
+- Added support for deploying pose classification and gesture classification models to UNIHIKER M10
+- Added a dark theme to the start page and programming modes, with an option to switch to dark blocks
+- Improved the connection and library management dialogs and the block category panel in Python Mode
+- Improved the interface layout across different screen resolutions
+- Added support for saving projects as `.sb3` files in Real-time Mode
+- Added mainboard support in MicroPython Mode: micro:bit v2, Maixduino, and Raspberry Pi Pico
+- Added AI blocks for UNIHIKER K10 in MicroPython Mode
+- Added micro:bit v1 support in Upload Mode
+- Added a progress bar in Upload Mode, updated the UNIHIKER K10 SDK, and added firmware flashing support for UNIHIKER K10
+- Added a GPU acceleration toggle to the start page settings
+- Improved translations across multiple languages
+- Other feature optimizations and bug fixes
+
 ## 20260807 Mind+ V2.0.7
 
 - Added Backpack feature in programming modes
